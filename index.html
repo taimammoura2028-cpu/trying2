@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #cccccc;
+    color: #063b62;
+}
+
+
+header {
+    background-color: #06385e;
+    color: white;
+    min-height: 150px;
+    padding: 20px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    display: block;
+}
+
+.heading {
+    text-align: center;
+}
+
+.heading h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+.heading p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+    align-self: flex-end;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+main {
+    padding: 32px 3%;
+}
+
+.top-section {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    gap: 20px;
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.info-card {
+    background-color: #eeeeee;
+    min-height: 160px;
+    padding: 30px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 19px;
+}
+
+
+.html-logo,
+.css-logo {
+    width: 100px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.html-logo {
+    width: 110px;
+    height: 110px;
+}
+
+.html-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.css-logo {
+    width: 110px;
+    height: 110px;
+}
+
+.css-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+
+
+aside {
+    background-color: #eeeeee;
+    padding: 20px;
+}
+
+aside a {
+    display: block;
+    color: #063b62;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin: 22px 0;
+}
+
+
+.content {
+    background-color: #eeeeee;
+    min-height: 300px;
+    margin-top: 28px;
+    padding: 30px 40px;
+}
+
+.code {
+    background-color: #06385e;
+    color: white;
+    width: 55%;
+    padding: 12px;
+    margin-top: 25px;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+
+.back-to-top {
+    display: block;
+    background-color: #06385e;
+    color: white;
+    text-decoration: none;
+    font-size: 45px;
+    text-align: center;
+    border-radius: 50%;
+    width: 85px;
+    height: 85px;
+    line-height: 80px;
+    margin: 40px 10px 0 auto;
+}
+
+
+footer {
+    background-color: #06385e;
+    color: white;
+    text-align: center;
+    padding: 28px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav {
+        align-self: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .top-section {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card {
+        padding: 20px;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .code {
+        width: 100%;
+    }
+
+    a:link { 
+        color: blue; 
+    }
+    a:visited { 
+        color: purple; 
+    }
+    a:hover { 
+        color: red; text-decoration: underline; 
+    }
+    a:active { 
+        color: green; 
+    }
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    
+    <header>
+        <div class="logo">
+    <img src="logopic.png" alt="Website Logo">
+</div>
+
+<div class="heading">
+        
+<h1>HTML & CSS GUIDE</h1>
+<p>A beginners guide to getting started</p>
+</div>
+
+<nav>
+<a href="#html">HTML</a>
+<a href="#css">CSS</a>
+<a href="#examples">Examples</a>
+</nav>
+    </header>
+
+    
+    <main>
+
+    <div class="top-section">
+
+    <div class="intro">
+
+    <section class="info-card">
+                    
+    <div>
+    <h2>What is HTML?</h2>
+    <h3>HTML is the language that builds a web page. It tells the browser what is on the page: a title, some text, a picture, a link</h3><br>
+    Basic structure and doctype:<br><br>
+    &lt;!DOCTYPE html&gt;<br>
+&lt;html lang="en"&gt;<br>
+&lt;head&gt;<br>
+    &lt;meta charset="UTF-8"&gt;<br>
+    &lt;title&gt;My Page&lt;/title&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+    &lt;h1&gt;Hello!&lt;/h1&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;<br><br><br>
+some points to explain:<br><br>
+&lt;!DOCTYPE html&gt;: the first line. It tells the browser this is an HTML5 page. It is not a tag.<br>
+&lt;html&gt;: wraps the whole page. lang="en" means English.<br>
+&lt;head&gt;: information about the page that you can't see (title, meta tags, CSS link).<br>
+&lt;title&gt;: the name shown in the browser tab.<br>
+&lt;body&gt;: everything you can see on the page.<br>
+    </div>
+    <div class="html-logo">
+    <img src="htmlpic.jfif" alt="Website Logo">
+</div>
+    </section>
+
+    <section class="info-card">
+    <div>
+    <h2>What is CSS?</h2>
+    <h3>CSS stands for Cascading Style Sheets, HTML builds the page, CSS makes it look good: colours, fonts, sizes, spacing, layout.</h3><br><br>
+    there is three ways to add CSS to your website:<br><br>
+    <li>1. Inline CSS<br></li>
+    &lt;p style="color: green; font-weight: bold;"&gt;This text uses inline CSS.&lt;/p&gt;<br><br>
+    <li>2. In-head (internal) CSS<br></li>
+    &lt;head&gt;<br>
+    &lt;style&gt;<br>
+        p {<br>
+            color: blue;<br>
+        }<br>
+    &lt;/style&gt;<br>
+    &lt;/head&gt;<br><br>
+    <li>3. External CSS<br></li>
+    &lt;head&gt;<br>
+    &lt;link rel="stylesheet" href="css/style.css"&gt;<br>
+&lt;/head&gt;<br><br>
+
+    </div>
+    <div class="css-logo">
+    <img src="csspic.jfif" alt="Website Logo">
+</div>
+</section>
+
+    </div>
+
+            
+    <aside>
+    <h2>Quicklinks</h2>
+    <a href="https://www.w3schools.com/">W3schools</a>
+    <a href="https://developer.mozilla.org/">MDN Webdocs</a>
+    <a href="#examples">Tutorial</a>
+    <a href="https://www.sublimetext.com/">Sublime Text</a>
+    <a href="#footer">Link to FTP upload</a>
+    </aside>
+
+    </div>
+
+       
+    <section class="content" id="html">
+
+    <div>
+    <h2>HTML</h2>
+    <h3>Examples of the HTML:</h3><br><br>
+  
+    <li>1. Headings:<br></li>
+    &lt;h1&gt;Heading 1&lt;/h1&gt;<br>
+    &lt;h2&gt;Heading 2&lt;/h2&gt;<br>
+    &lt;h3&gt;Heading 3&lt;/h3&gt;<br><br>
+  
+    <li>2. Section, div, paragraph, span:<br></li>
+    &lt;section&gt;<br>
+    &lt;h3&gt;My Section&lt;/h3&gt;<br>
+    &lt;div&gt;<br>
+        &lt;p&gt;A paragraph with a &lt;span class="highlight&gt;special word&lt;/span&gt;.&lt;/p&gt;<br>
+        &lt;p&gt;First line&lt;br&gt;Second line&lt;/p&gt;<br>
+    &lt;/div&gt;<br>
+    &lt;hr&gt;<br>
+    &lt;/section&gt;<br><br>
+  
+    <li>3. Text formatting:<br></li>
+    &lt;p&gt;&lt;strong&gt;Strong&lt;/strong&gt; and &lt;em&gt;emphasis&lt;/em&gt;&lt;/p&gt;<br>
+    &lt;p&gt;&lt;mark&gt;Marked&lt;/mark&gt; and &lt;small&gt;small&lt;/small&gt;&lt;/p&gt;<br>
+    &lt;p&gt;&lt;del&gt;Deleted&lt;/del&gt; and &lt;ins&gt;inserted&lt;/ins&gt;&lt;/p&gt;<br>
+    &lt;p&gt;&lt;sub&gt;2&lt;/sub&gt;O and 10&lt;sup&gt;2&lt;/sup>&lt;/p&gt;<br><br>
+
+    <li>4. Lists:&lt<br></li>
+    &lt;ul&gt;<br>
+    &lt;li&gt;HTML&lt;/li&gt;<br>
+    &lt;li&gt;CSS&lt;/li&gt;<br>
+    &lt;/ul&gt;<br>
+
+    &lt;ol&gt;<br>
+    &lt;li&gt;Write the HTML&lt;/li&gt;<br>
+    &lt;li&gt;Add the CSS&lt;/li&gt;<br>
+    &lt;/ol&gt;<br>
+
+    &lt;dl&gt;<br>
+    &lt;dt&gt;HTML&lt;/dt&gt;<br>
+    &lt;dd&gt;The structure of a page&lt;/dd&gt;<br>
+    &lt;/dl&gt;<br>
+
+    &lt;/div&gt;<br><br>
+
+    <li>5. Hyperlinks:<br></li>
+    &lt;a href="https://www.w3schools.com/" target="_blank">W3Schools&lt;/a&gt;<br>
+    &lt;a href="#css">Jump to CSS&lt;/a&gt;<br>
+    &lt;a href="mailto:name@example.com">Send an email&lt;/a&gt;<br><br>
+
+    <li>6. Special characters:<br></li>
+    &lt;p&gt;&#xA9; &#x20AC; &#x2665; &#x2192;&lt;/p&gt;<br>
+    © = copyright the code for it is &amp;#xA9;<br>
+    € = euro the code for it is &amp;#x20AC;<br>
+    ♥ = heart the code for it is &amp;#x2665;<br>
+    → = right arrow the code for it is &amp;#x2192;<br>
+
+
+    </section>
+
+        
+    <section class="content" id="css">
+    <h2>CSS</h2>
+    <h3>Examples of CSS:</h3><br><br>
+    <li>1. Selectors: element, class, ID:<br></li>
+    &lt;p&gt;Element selector&lt;/p&gt;<br>
+    &lt;p class="highlight">Class selector&lt;/p&gt;<br>
+    &lt;p&gt; id="special">ID selector&lt;/p&gt;<br>
+    p { line-height: 1.6; }<br>
+    .highlight { background-color: yellow; }<br>
+    #special { color: red; font-weight: bold; }<br><br>
+
+    <li>2. Font properties:<br></li>
+    .font-demo {<br>
+    font-family: Georgia, serif;<br>
+    font-size: 22px;<br>
+    font-weight: bold;<br>
+    font-style: italic;<br>
+    font-variant: small-caps;<br>
+    }<br><br>
+
+    <li>3. Text properties:<br></li>
+    .text-demo {<br>
+    color: #264de4;<br>
+    text-align: center;<br>
+    text-decoration: underline;<br>
+    text-transform: uppercase;<br>
+    letter-spacing: 3px;<br>
+    line-height: 2;<br>
+    text-shadow: 2px 2px 4px #999999;<br>
+    }<br><br>
+
+    <li>4. Colour properties:<br></li>
+    .colour-name { color: crimson; }<br>
+    .colour-hex  { color: #264de4; }<br>
+    .colour-rgb  { color: rgb(0, 128, 0); }<br><br>
+
+    <li>5. Background properties:<br></li>
+    .bg-colour {<br>
+    background-color: #ffe9a8;<br>
+    }<br>
+
+    .bg-photo {<br>
+    background-image: url("../images/mountain.jpg");<br>
+    background-repeat: no-repeat;<br>
+    background-size: cover;<br>
+    background-position: center;<br>
+    height: 130px;<br>
+    }<br><br>
+
+    <li>6. Positioning:<br></li>
+    &lt;div id="box"&gt;<br>
+    &lt;div class="small"&gt;Static&lt;/div&gt;<br>
+    &lt;div class="small move"&gt;Relative&lt;/div&gt;<br>
+    &lt;div class="small corner"&gt;Absolute&lt;/div&gt;<br>
+    &lt;/div&gt;<br><br>
+
+    #box { position: relative; height: 190px; }<br>
+    .move { position: relative; top: 10px; left: 40px; }<br>
+    .corner { position: absolute; bottom: 10px; right: 10px; }<br><br>
+
+    <li>7. Hyperlink states<br></li>
+    a:link    { color: blue; }<br>
+    a:visited { color: purple; }<br>
+    a:hover   { color: red; text-decoration: underline; }<br>
+    a:active  { color: green; }<br>
+
+
+    
+
+    </section>
+
+        
+    <section class="content" id="examples">
+    <h2>Examples</h2>
+    <h3>HTML and CSS examples:</h3><br><br>
+    </section>
+
+    <a href="#" class="back-to-top">↑</a>
+
+    </main>
+
+    
+    <footer id="footer">
+        CIFET © copyright 'Student Name here' 2026
+    </footer>
+
+</body>
+</html>
